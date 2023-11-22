@@ -46,7 +46,6 @@ Ik heb eerst de HTML geschreven:
 
 Toen heb ik de CSS geschreven, hierbij heb ik gebruik gemaakt van de root die ik heb gemaakt bij analyseren:
 ```
-:root{
 --primary-color:white; /* achtergrond kleur */
 --secondary-color:blue;/* kleur artikel*/
 --tertiary-color:rgb(255, 2, 175); /* tekst*/
@@ -76,91 +75,45 @@ body {
     padding: 10px;
 }
   
-.article-box1 {
+/* hele kaartje*/
+.article-box1,.article-box2,.article-box3 {
     height: var(--article-height);
     background-color: var(--secondary-color);
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 5px var(--tertiary-color);
     margin: 10px;
     padding: 10px;
     border-radius: 10px;
 }
-
-.article-box1:hover{
-    transform: var(--transform-artikel);
-    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
-}
-
-.article-box2:hover{
-        transform: var(--transform-artikel);
-        transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
-}
-
-.article-box2 {
-    height: var(--article-height);
-    background-color: var(--secondary-color);
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    margin: 10px;
-    padding: 10px;
-    border-radius: 10px;
-}
-.article-box3 {
-    height: var(--article-height);
-    background-color: var(--secondary-color);
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    margin: 10px;
-    padding: 10px;
-    border-radius: 10px;
-}
-
-
-.article-details1 {
-    text-align: center;
-}
-
-.article-details2 {
-    text-align: center;
-}
-
-.article-details3 {
-    text-align: center;
-}
-
-
-.article-img1 {
+/* afbeelding kaartje*/
+.article-img1,.article-img2,.article-img3{
     width: var(--img-width);
     height: var(--img-height);
     border-radius:var(--img-border-radius);
     margin-bottom: var(--img-margin);
 }
-
-.article-img2 {
-    width: var(--img-width);
-    height: var(--img-height);
-    border-radius: var(--img-border-radius);
-    margin-bottom: var(--img-margin);
+/* plaatsing kaartje*/
+.article-details1,.article-details2,.article-details3 {
+    text-align: center;
 }
-
-.article-img3 {
-    width: var(--img-width);
-    height: var(--img-height);
-    border-radius: var(--img-border-radius);
-    margin-bottom: var(--img-margin);
-}
-
-.article-details1 h2 {
+/* welk bedrijf review*/
+.article-details1 h2,.article-details2 h2,.article-details3 h2 {
     color: var(--tertiary-color);
     margin-bottom: 15px;
 }
-
-.article-details2 p {
+/* wat het bedrijf zegt*/
+.article-details1 p,.article-details2 p,.article-details3 p{
     color: var(--tertiary-color);
-    margin-bottom: 15px;
-    font-family: var(--secondary-font);
 }
 
 .rating-star {
     color: #ff9d00;
     font-size: 24px;
     margin-top: 10px;
+}
+
+/* effect*/
+.article-box1:hover,.article-box2:hover,.article-box3:hover{
+    transform: var(--transform-artikel);
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
 }
 ```
