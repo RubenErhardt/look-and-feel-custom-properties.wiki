@@ -14,3 +14,4 @@ Ik ga gebruik maken van verschillende kleuren, fonts, heights,widths,margins.pad
 --img-margin:15px;
 --img-border-radius:20px;
 ```
+
