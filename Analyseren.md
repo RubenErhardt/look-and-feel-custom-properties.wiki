@@ -15,3 +15,5 @@ Ik ga de volgende custom properties in css gebruiken voor mijn html:
 --img-margin:15px;
 --img-border-radius:20px;
 ```
+
+Ik ga gebruik maken van verschillende kleuren, fonts, heights,widths,margins.paddings, en border radius. Dit ga ik doen door custom properties te gebruiken. Hierdoor ontstaat consistentie en dat is heel belangrijk. 
