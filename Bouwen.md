@@ -45,7 +45,7 @@ Ik heb eerst de HTML geschreven:
 </html>
 ```
 
-Toen heb ik de CSS geschreven, hierbij heb ik gebruik gemaakt van de root die ik heb gemaakt bij analyseren:
+Toen heb ik de CSS geschreven, hierbij heb ik gebruik gemaakt van de root die ik heb gemaakt bij analyseren. Door de custom properties is mijn code consistent.Hierdoor is elk "article" exact hetzelfde. Ook heb ik een duidelijke structuur in mijn css gemaakt. Ik heb uitgelegd wat alles betekend.
 ```
 --primary-color:white; /* achtergrond kleur */
 --secondary-color:blue;/* kleur artikel*/
@@ -53,13 +53,13 @@ Toen heb ik de CSS geschreven, hierbij heb ik gebruik gemaakt van de root die ik
 --primary-font:"Gill Sans", sans-serif;
 --secondary-font:"cursive";
 --article-height:450px; /* hoogte artikel*/
---img-height:250px;
---img-width:250px;
---box-margin:10px;
---box-padding:10px;
+--img-height:250px; /* hoogte afbeelding*/
+--img-width:250px; /* breedte afbeelding*/
+--box-margin:10px; /*the space around an element's border*/
+--box-padding:10px; /*the space between its content and its border*/
 --img-margin:15px;
---img-border-radius:20px;
---transform-artikel:translateY(20px);
+--img-border-radius:20px; /*rounds the corners of an element's outer border edge*/
+--transform-article:translateY(20px); /*animatie artikel*/
 
 }
 
