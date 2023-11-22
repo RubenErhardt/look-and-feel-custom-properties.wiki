@@ -75,7 +75,7 @@ body {
     padding: 10px;
 }
   
-/* hele kaartje*/
+**/* hele kaartje*/**
 .article-box1,.article-box2,.article-box3 {
     height: var(--article-height);
     background-color: var(--secondary-color);
@@ -84,23 +84,23 @@ body {
     padding: 10px;
     border-radius: 10px;
 }
-/* afbeelding kaartje*/
+**/* afbeelding kaartje*/**
 .article-img1,.article-img2,.article-img3{
     width: var(--img-width);
     height: var(--img-height);
     border-radius:var(--img-border-radius);
     margin-bottom: var(--img-margin);
 }
-/* plaatsing kaartje*/
+**/* plaatsing kaartje*/**
 .article-details1,.article-details2,.article-details3 {
     text-align: center;
 }
-/* welk bedrijf review*/
+**/* welk bedrijf review*/**
 .article-details1 h2,.article-details2 h2,.article-details3 h2 {
     color: var(--tertiary-color);
     margin-bottom: 15px;
 }
-/* wat het bedrijf zegt*/
+**/* wat het bedrijf zegt*/**
 .article-details1 p,.article-details2 p,.article-details3 p{
     color: var(--tertiary-color);
 }
@@ -111,7 +111,7 @@ body {
     margin-top: 10px;
 }
 
-/* effect*/
+**/* effect*/**
 .article-box1:hover,.article-box2:hover,.article-box3:hover{
     transform: var(--transform-artikel);
     transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
