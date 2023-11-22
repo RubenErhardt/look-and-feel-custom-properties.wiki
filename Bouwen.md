@@ -1,3 +1,5 @@
+ Na de analyse ben ik dit gaan bouwen. 
+
 Ik heb eerst de HTML geschreven:
 ```
 <!DOCTYPE html>
