@@ -118,3 +118,5 @@ body {
     transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
 }
 ```
+
+deze link gaat naar de website: https://rubenerhardt.github.io/look-and-feel-custom-properties/
