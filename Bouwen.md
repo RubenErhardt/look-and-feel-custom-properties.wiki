@@ -1,6 +1,6 @@
 Na de analyse ben ik dit gaan bouwen. 
 Ik heb eerst de HTML geschreven:
-```
+```HTML
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -46,7 +46,7 @@ Ik heb eerst de HTML geschreven:
 ```
 
 Toen heb ik de CSS geschreven, hierbij heb ik gebruik gemaakt van de root die ik heb gemaakt bij analyseren. Door de custom properties is mijn code consistent.Hierdoor is elk "article" exact hetzelfde. Ook heb ik een duidelijke structuur in mijn css gemaakt. Ik heb uitgelegd wat alles betekend.
-```
+```CSS
 --primary-color:white; /* achtergrond kleur */
 --secondary-color:blue;/* kleur artikel*/
 --tertiary-color:rgb(255, 2, 175); /* tekst*/
